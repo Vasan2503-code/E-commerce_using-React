@@ -1,0 +1,17 @@
+
+name: Source Code Monitor
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/**'
+
+jobs:
+  print_message:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print a message
+        run: echo "Source code updated!"
